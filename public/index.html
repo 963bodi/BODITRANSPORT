@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BODI Transport</title><link rel="stylesheet" href="/style.css"></head><body>
+<header><b>BODI TRANSPORT</b><nav><a href="#destinations" data-i18n="navDest"></a><a href="#quote" data-i18n="navQuote"></a><a href="/admin.html" data-i18n="navLogin"></a><button id="lang">DE</button></nav></header>
+<div class="hero"><h1 data-i18n="headline"></h1><p data-i18n="sub"></p><a class="btn" href="#quote" data-i18n="navQuote"></a></div>
+<section id="destinations"><h2 data-i18n="world"></h2><p class="note" data-i18n="note"></p><div id="regions" class="grid"></div></section>
+<section id="quote"><h2 data-i18n="navQuote"></h2><form id="qf" class="card">
+<input name="company" placeholder="Company"><input name="contactName" placeholder="Name" required><input name="email" type="email" placeholder="Email" required><input name="phone" placeholder="Phone">
+<input name="origin" placeholder="Loading address / country" required><input name="destination" placeholder="Delivery address / country" required>
+<input name="pallets" type="number" min="0" placeholder="Pallets"><input name="weightKg" type="number" min="0" placeholder="Weight (kg)"><input name="loadingMeters" type="number" min="0" step="0.1" placeholder="Loading meters">
+<input name="goods" placeholder="Goods"><input name="desiredDate" type="date"><textarea name="message" rows="3" placeholder="Message"></textarea>
+<button type="submit" data-i18n="send"></button><p id="qmsg"></p></form></section>
+<footer style="text-align:center;padding:2rem" class="note">BODI Transport · Eassin Alkudur · Rovenkampstraße 15, 48527 Nordhorn · kontakt@boditransport.eu · DE 326 88 5720</footer>
+<script src="/site.js"></script></body></html>

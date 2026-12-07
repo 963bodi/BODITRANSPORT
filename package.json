@@ -1,0 +1,12 @@
+{
+  "name": "boditransport",
+  "version": "0.1.0",
+  "private": true,
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/app.test.js"
+  },
+  "engines": { "node": ">=22.13" },
+  "dependencies": { "express": "4.21.2" }
+}

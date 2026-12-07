@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BODI Admin</title><link rel="stylesheet" href="/style.css"></head><body>
+<header><b>BODI ADMIN</b><nav><a href="/">Site</a><button id="out" hidden>Logout</button></nav></header>
+<section id="login"><form class="card" id="lf"><input name="email" type="email" placeholder="Email" required><input name="password" type="password" placeholder="Password" required><button>Login</button><p id="lmsg" class="err"></p></form></section>
+<section id="app" hidden><h2>Destinations</h2><label><input type="checkbox" id="show" style="width:auto"> Show destinations section on website</label>
+<form id="rf" class="card"><input name="name" placeholder="New region"><button>Add region</button></form><div id="regs"></div>
+<h2>Quote requests</h2><div id="quotes"></div></section>
+<script src="/admin.js"></script></body></html>
